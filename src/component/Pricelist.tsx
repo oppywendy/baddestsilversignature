@@ -25,7 +25,7 @@ const Pricelist = () => {
         { service: "One Hour Sketch", price: "15,000" },
         { service: "Pedicure", price: "25,000" },
         { service: "Manicure", price: "10,000" },
-        { service: "Pedicure and Manicure", price: "30,000" },
+        { service: "Pedicure & Manicure", price: "30,000" },
       ],
     },
     {
